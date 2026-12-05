@@ -1,6 +1,6 @@
 export default function Hero() {
   return (
-    <section className="min-h-screen flex flex-col items-center justify-center text-center px-6 bg-linear-to-br from-violet-100 via-white to-orange-100">
+    <section className="min-h-[70vh] flex flex-col items-center justify-center text-center px-6 bg-linear-to-br from-violet-100 via-white to-orange-100">
       <h1 className="text-4xl md:text-6xl font-bold text-slate-900">
         Inkling Studio
       </h1>

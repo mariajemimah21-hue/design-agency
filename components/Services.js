@@ -9,7 +9,7 @@ const services = [
 
 export default function Services() {
   return (
-    <section id="services" className="mx-auto max-w-6xl px-6 py-20">
+    <section id="services" className="mx-auto max-w-6xl px-6 py-12">
       <h2 className="text-center text-3xl font-bold">Our Services</h2>
       <div className="mt-10 grid gap-6 sm:grid-cols-2 lg:grid-cols-4">
         {services.map((service) => (
