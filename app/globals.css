@@ -1,5 +1,26 @@
 @import "tailwindcss";
+@custom-variant dark (&:where(.dark, .dark *));
 
 html {
   scroll-behavior: smooth;
+  scroll-padding-top: 4rem;
+}
+
+body {
+  background: white;
+  color: #0f172a;
+}
+
+.dark body {
+  background: #020617;
+  color: #f1f5f9;
+}
+
+@keyframes fade-up {
+  from { opacity: 0; transform: translateY(20px); }
+  to { opacity: 1; transform: translateY(0); }
+}
+
+.fade-up {
+  animation: fade-up 0.8s ease-out;
 }

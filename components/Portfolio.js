@@ -12,7 +12,7 @@ export default function Portfolio() {
       <h2 className="text-center text-3xl font-bold">Our Work</h2>
       <div className="mt-10 grid gap-6 sm:grid-cols-2 lg:grid-cols-3">
         {projects.map((project) => (
-          <div key={project.title} className="group overflow-hidden rounded-2xl border border-slate-200">
+          <div key={project.title} className="group overflow-hidden rounded-2xl border border-slate-200 dark:border-slate-800">
             <div className="relative aspect-4/3 overflow-hidden">
               <Image
                 src={project.image}

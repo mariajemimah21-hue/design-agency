@@ -1,10 +1,10 @@
 import ServiceCard from "./ServiceCard";
 
 const services = [
-  { icon: "🎨", title: "UI/UX Design", description: "Interfaces that are simple and pleasant to use." },
-  { icon: "💻", title: "Web Development", description: "Fast, responsive websites that work on any device." },
-  { icon: "✨", title: "Branding", description: "Logos and identities people remember." },
-  { icon: "📈", title: "Digital Marketing", description: "Campaigns that help you reach the right audience." },
+  { icon: "🎨", title: "UI/UX Design", description: "Interfaces that are simple to use." },
+  { icon: "💻", title: "Web Development", description: "Fast websites that work on any device." },
+  { icon: "✨", title: "Branding", description: "Identities people remember." },
+  { icon: "📈", title: "Digital Marketing", description: "Campaigns that reach the right people." },
 ];
 
 export default function Services() {
