@@ -16,7 +16,8 @@ Next.js (App Router), React, Tailwind CSS, Vercel
 
 ## Features
 Hero, Services, Portfolio and Contact components, responsive grids,
-hover effects, form validation, SEO metadata, next/image
+hover effects, form validation, SEO metadata, next/image,
+Mobile menu, footer
 
 ## Assumptions
 The agency and projects are fictional. The form validates input and
